@@ -35,9 +35,9 @@
       "source": {
         "source": "github",
         "repo": "svd/mcp-client-kit",
-        "ref": "plugin-v0.7.0"
+        "ref": "plugin-v0.8.0"
       },
-      "description": "Turn any MCP server into typed Python you own — one async def per tool, return types probed from real responses (skills: generate-mcp-wrappers, generate-mcp-runner)."
+      "description": "Turn any MCP server into typed Python you own — one async def per tool, return types probed from real responses; or answer a question with live calls (skills: generate-mcp-wrappers, generate-mcp-runner, call-mcp-server)."
     },
     {
       "name": "mgraphctl",
